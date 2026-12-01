@@ -57,7 +57,7 @@ async def handle_start(
         raw_ref_id = ref_arg[4:]
         if raw_ref_id.isdigit():
             referrer_id = int(raw_ref_id)
-            if referrer_id != user.id:
+            if is_new_user and referrer_id != user.id:
                 ref_repo = ReferralRepository(session)
                 existing_ref = await ref_repo.get_referral_source(user.id)
                 if existing_ref is None:
