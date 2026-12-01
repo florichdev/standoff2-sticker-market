@@ -5,7 +5,7 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688.svg?logo=fastapi)](https://fastapi.tiangolo.com/)
 [![SQLAlchemy 2.0](https://img.shields.io/badge/SQLAlchemy-2.0%20(async)-D71F00.svg?logo=sqlalchemy)](https://docs.sqlalchemy.org/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15+-4169E1.svg?logo=postgresql)](https://www.postgresql.org/)
-[![Tests](https://img.shields.io/badge/Tests-65%20Passing-brightgreen.svg)](https://docs.pytest.org/)
+[![CI](https://github.com/florichdev/standoff2-sticker-market/actions/workflows/ci.yml/badge.svg)](https://github.com/florichdev/standoff2-sticker-market/actions/workflows/ci.yml)
 [![Code Style](https://img.shields.io/badge/Code%20Style-Black%20%7C%20Ruff-000000.svg)](https://github.com/astral-sh/ruff)
 
 High-performance P2P trading platform for game assets (skins, craft stickers, collections) with an anonymous buyer-seller deal chat, automated channel broadcasts, Telegram Stars monetization, and a secure **FastAPI** web administration dashboard.
@@ -107,7 +107,7 @@ python -m src.main
 
 ### 6. Run Test Suite
 ```bash
-pytest -v tests/
+python -m pytest -v tests/
 ```
 
 ---
