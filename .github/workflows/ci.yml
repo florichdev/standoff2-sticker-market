@@ -27,8 +27,9 @@ jobs:
 
       - name: Run pytest
         env:
+          PYTHONPATH: "."
           BOT_TOKEN: "123456:ABC-DEF1234ghIkl-zyx57W2v1u123ew11"
           ADMIN_IDS: "123456789"
           DATABASE_URL: "postgresql+asyncpg://postgres:postgres@localhost:5432/standoff_test"
           WEB_ADMIN_SECRET: "ci-test-secret"
-        run: pytest -v tests/
+        run: python -m pytest -v tests/
