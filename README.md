@@ -1,12 +1,13 @@
 # Standoff 2 Sticker Market & Management Hub
 
-[![Python](https://img.shields.io/badge/Python-3.11%20%7C%203.12-blue.svg?logo=python)](https://www.python.org/)
-[![Aiogram 3](https://img.shields.io/badge/Aiogram-3.x-2CA5E0.svg?logo=telegram)](https://docs.aiogram.dev/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688.svg?logo=fastapi)](https://fastapi.tiangolo.com/)
-[![SQLAlchemy 2.0](https://img.shields.io/badge/SQLAlchemy-2.0%20(async)-D71F00.svg?logo=sqlalchemy)](https://docs.sqlalchemy.org/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15+-4169E1.svg?logo=postgresql)](https://www.postgresql.org/)
+[![Python](https://img.shields.io/badge/Python-3.11%20%7C%203.12-blue.svg?logo=python&style=flat-square)](https://www.python.org/)
+[![Aiogram 3](https://img.shields.io/badge/Aiogram-3.x-2CA5E0.svg?logo=telegram&style=flat-square)](https://docs.aiogram.dev/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688.svg?logo=fastapi&style=flat-square)](https://fastapi.tiangolo.com/)
+[![SQLAlchemy 2.0](https://img.shields.io/badge/SQLAlchemy-2.0%20(async?style=flat-square)-D71F00.svg?logo=sqlalchemy)](https://docs.sqlalchemy.org/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15+-4169E1.svg?logo=postgresql&style=flat-square)](https://www.postgresql.org/)
 [![CI](https://github.com/florichdev/standoff2-sticker-market/actions/workflows/ci.yml/badge.svg)](https://github.com/florichdev/standoff2-sticker-market/actions/workflows/ci.yml)
-[![Code Style](https://img.shields.io/badge/Code%20Style-Black%20%7C%20Ruff-000000.svg)](https://github.com/astral-sh/ruff)
+[![License: MIT](https://img.shields.io/badge/License-MIT-18181B?style=flat-square)](LICENSE)
+[![Code Style](https://img.shields.io/badge/Code%20Style-Black%20%7C%20Ruff-000000.svg?style=flat-square)](https://github.com/astral-sh/ruff)
 
 High-performance P2P trading platform for game assets (skins, craft stickers, collections) with an anonymous buyer-seller deal chat, automated channel broadcasts, Telegram Stars monetization, and a secure **FastAPI** web administration dashboard.
 
